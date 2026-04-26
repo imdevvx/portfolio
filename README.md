@@ -107,7 +107,7 @@ Frontend/
 - Integrated contact system
 - Fast and lightweight (no frameworks)
 
-✍️ AUTHOR
+## ✍️ AUTHOR
 
 DEV
 
